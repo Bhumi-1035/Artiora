@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "610381089627",
+    "project_id": "artiora",
+    "storage_bucket": "artiora.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610381089627:android:cbf4d265ac0802eecba87e",
+        "android_client_info": {
+          "package_name": "com.example.artiora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "610381089627-rbbkjfv3s9uffuaj9d57flp7fhtrsinp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.artiora",
+            "certificate_hash": "bf71f05ca4e7939abbc70cb64a2accede59cf88a"
+          }
+        },
+        {
+          "client_id": "610381089627-pcarioiltfdl0rdolh1j4meiive6os9j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4XB0aqRwFFdcpDMB-OvbTcgbP-bQWd-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "610381089627-pcarioiltfdl0rdolh1j4meiive6os9j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
